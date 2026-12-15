@@ -1,5 +1,5 @@
 {
-    "version": "2.10.1",
+    "version": "2.10.3",
     "description": "Scalable datastore for metrics, events, and real-time analytics.",
     "homepage": "https://www.influxdata.com/",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://dl.influxdata.com/influxdb/releases/influxdb2-2.10.1-windows-amd64.zip",
-            "hash": "56d4a62b78c5baf1553f2d5ed47c5389fb429f0e4412761554019c7f80540cfd",
+            "url": "https://dl.influxdata.com/influxdb/releases/influxdb2-2.10.3-windows-amd64.zip",
+            "hash": "9aa7c8d7f7e522a3ef1f8e98f94f89a13a1ca75f8abaf5c8322720973195421c",
             "extract_dir": "influxdb2_windows_amd64"
         }
     },
